@@ -2,7 +2,15 @@
   "workbench.colorCustomizations": {
     "activityBar.background": "#3B2739",
     "titleBar.activeBackground": "#52374F",
-    "titleBar.activeForeground": "#FBFAFB"
+    "titleBar.activeForeground": "#FBFAFB",
+    "titleBar.inactiveBackground": "#3B2739",
+    "titleBar.inactiveForeground": "#FBFAFB",
+    "statusBar.background": "#3B2739",
+    "statusBar.foreground": "#FBFAFB",
+    "statusBar.debuggingBackground": "#3B2739",
+    "statusBar.debuggingForeground": "#FBFAFB",
+    "statusBar.noFolderBackground": "#3B2739",
+    "statusBar.noFolderForeground": "#FBFAFB"
   },
   "spellright.language": ["en", "ru", "uk"],
   "spellright.documentTypes": ["markdown", "latex", "plaintext"]
